@@ -1,0 +1,29 @@
+# WorkBuddy project data
+.workbuddy/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build output
+dist/
+dist2/
+build/
+build2/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Settings (local, don't share)
+.invoice_layout_settings.json
+
+# Test outputs
+test_*.pdf
+*.crash.log
